@@ -1,0 +1,29 @@
+.bpsc-card{box-sizing:border-box;position:relative;max-width:420px;margin:24px auto;padding:20px 18px 18px;border-radius:26px;overflow:hidden;text-align:center;font:500 16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--bpsc-ink);background:radial-gradient(circle at 50% 0,var(--bpsc-light),var(--bpsc-bg) 75%);user-select:none;-webkit-user-select:none}
+.bpsc-card *{box-sizing:border-box}
+.bpsc-card:empty{min-height:460px;background:#f1f1f4}
+.bpsc-card .bpsc-logo{display:block;width:auto;height:auto;max-width:70%;max-height:52px;margin:0 auto 10px;object-fit:contain}
+.bpsc-card .bpsc-name{margin:0 0 6px;font-weight:800;font-size:18px}
+.bpsc-card .bpsc-headline{margin:0 0 4px;font-size:27px;line-height:1.15;font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
+.bpsc-card .bpsc-hint{margin:0 0 14px;font-size:16px}
+.bpsc-foil{position:relative;width:100%;aspect-ratio:5/4;border-radius:20px;overflow:hidden;background:#fff;color:#1b1340;box-shadow:0 12px 30px rgba(27,19,64,.2)}
+.bpsc-foil canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .35s}
+.bpsc-foil canvas.is-gone{opacity:0;pointer-events:none}
+.bpsc-foil canvas:focus-visible{outline:3px solid #1b1340;outline-offset:-6px}
+.bpsc-under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px}
+.bpsc-row{display:flex;justify-content:center;gap:8px}
+.bpsc-card .bpsc-row img{width:76px;height:76px;max-width:27%;margin:0;object-fit:contain}
+.bpsc-under strong{font-size:23px;line-height:1.2;font-weight:800}
+.bpsc-under span{font-size:17px;line-height:1.3;font-weight:600;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.bpsc-after{display:grid;gap:10px;margin-top:14px}
+.bpsc-after[hidden]{display:none}
+.bpsc-card .bpsc-code,.bpsc-card .bpsc-btn{display:block;width:100%;margin:0;border-radius:14px;font-family:inherit;text-align:center;cursor:pointer}
+.bpsc-card .bpsc-code{padding:10px 12px;border:2px dashed var(--bpsc-color);background:#fff;color:#1b1340;user-select:text;-webkit-user-select:text}
+.bpsc-code small{display:block;font-size:13px;line-height:1.4;color:#544d74}
+.bpsc-code b{display:block;font-size:23px;line-height:1.3;letter-spacing:.05em;overflow-wrap:anywhere}
+.bpsc-card .bpsc-btn{padding:14px 18px;border:0;background:var(--bpsc-color);color:var(--bpsc-on);font-weight:800;font-size:17px;line-height:1.2;text-decoration:none}
+.bpsc-card .bpsc-btn:hover{filter:brightness(1.08)}
+.bpsc-card .bpsc-code:focus-visible,.bpsc-card .bpsc-btn:focus-visible{outline:3px solid #1b1340;outline-offset:2px}
+.bpsc-card .bpsc-credit{display:block;margin-top:12px;font-size:12.5px;color:inherit;text-decoration:underline}
+.bpsc-bit{position:absolute;top:-14px;width:9px;height:14px;border-radius:2px;pointer-events:none;animation:bpsc-fall 2.2s ease-in both}
+@keyframes bpsc-fall{to{transform:translateY(720px) rotate(700deg);opacity:.2}}
+@media (prefers-reduced-motion:reduce){.bpsc-foil canvas{transition:none}.bpsc-bit{display:none}}

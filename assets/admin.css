@@ -1,0 +1,26 @@
+.bpsc-form{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;padding:8px 4px}
+.bpsc-form h3{margin:22px 0 8px;font-size:15px}
+.bpsc-form h3:first-child{margin-top:4px}
+.bpsc-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bpsc-fields label{display:block;font-weight:600}
+.bpsc-fields input[type=text],.bpsc-fields input[type=url],.bpsc-fields select{width:100%;max-width:none;margin-top:4px;font-weight:400}
+.bpsc-fields input[type=color]{display:block;width:72px;height:36px;margin-top:4px;padding:2px}
+.bpsc-prizes{width:100%;table-layout:fixed;border-collapse:collapse}
+.bpsc-prizes th{text-align:left;padding:0 8px 4px 0}
+.bpsc-prizes td{padding:0 8px 8px 0}
+.bpsc-prizes input{width:100%;min-width:0;padding:0 8px}
+.bpsc-prizes th:nth-child(2){width:27%}
+.bpsc-prizes th:nth-child(3){width:76px}
+.bpsc-prizes th:nth-child(4){width:44px}
+.bpsc-prizes th:nth-child(5){width:24px}
+.bpsc-prizes .bpsc-del{text-decoration:none;min-height:36px}
+.bpsc-prizes .bpsc-out{font-variant-numeric:tabular-nums}
+.bpsc-preview{position:sticky;top:48px;align-self:start}
+.bpsc-preview .bpsc-card{margin:8px 0}
+.bpsc-logo-row{display:flex;align-items:center;gap:10px;margin-top:4px}
+.bpsc-logo-row img{max-width:120px;max-height:44px}
+.bpsc-games{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,260px));gap:20px;margin:20px 0}
+.bpsc-games div{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:14px}
+.bpsc-games img{display:block;width:100%;height:auto;border-radius:6px}
+@media (max-width:1100px){.bpsc-form{grid-template-columns:1fr}.bpsc-preview{position:static;max-width:420px}}
+@media (max-width:600px){.bpsc-fields{grid-template-columns:1fr}.bpsc-prizes thead{display:none}.bpsc-prizes tr{display:block;padding:10px 0;border-top:1px solid #dcdcde}.bpsc-prizes td{display:block;padding:0 0 8px}.bpsc-prizes td::before{content:attr(data-label);display:block;font-weight:600}}
