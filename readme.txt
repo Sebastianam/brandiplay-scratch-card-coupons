@@ -4,7 +4,7 @@ Tags: scratch card, coupon, gamification, woocommerce, promotion
 Requires at least: 6.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ The service is provided by ORIGX Limited: [terms of service](https://brandiplay.
 2. A card after scratching.
 
 == Changelog ==
+
+= 1.0.1 =
+* Updated the note about Brandiplay games in the settings.
 
 = 1.0.0 =
 * First release.

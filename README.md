@@ -43,7 +43,7 @@ Needs WordPress 6.3 and PHP 7.4 or newer.
 
 ## More games
 
-Want a catching, tapping or memory game with your logo? Make one at [brandiplay.com](https://brandiplay.com/make), play it for free, and pay once to publish it: $49 for 12 months online, no subscription. Show it in WordPress with `[brandiplay_game]`.
+Want a catching, tapping or memory game with your logo? Make one at [brandiplay.com](https://brandiplay.com/make), play it for free, and pay once to publish it, without a subscription. Show it in WordPress with `[brandiplay_game]`.
 
 ## Licence and contact
 

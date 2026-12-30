@@ -225,7 +225,7 @@ function bpsc_more_page() {
 	?>
 	<div class="wrap">
 		<h1><?php esc_html_e( 'More games for your shop', 'brandiplay-scratch-card-coupons' ); ?></h1>
-		<p><?php esc_html_e( 'The scratch card in this plugin is free and complete. On brandiplay.com you can also make these games with your logo and reward. Trying them is free; publishing one costs $49 once for 12 months.', 'brandiplay-scratch-card-coupons' ); ?></p>
+		<p><?php esc_html_e( 'The scratch card in this plugin is free and complete. On brandiplay.com you can also make these games with your logo and reward. Trying them is free, and publishing one is a single payment without a subscription.', 'brandiplay-scratch-card-coupons' ); ?></p>
 		<div class="bpsc-games">
 			<?php foreach ( $games as $key => $game ) : ?>
 				<div><img src="<?php echo esc_url( BPSC_URL . 'assets/shot-' . $key . '.webp' ); ?>" alt=""><h2><?php echo esc_html( $game[0] ); ?></h2><p><?php echo esc_html( $game[1] ); ?></p></div>
